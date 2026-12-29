@@ -1,0 +1,50 @@
+[
+  {
+    "rank": 1,
+    "image_index": 3,
+    "image": "Antraknosa (126).jpg",
+    "n_fp": 5,
+    "n_fn": 4,
+    "saved_visual": "error_examples/err_01_Antraknosa (126).jpg"
+  },
+  {
+    "rank": 2,
+    "image_index": 11,
+    "image": "Antraknosa (168).jpg",
+    "n_fp": 1,
+    "n_fn": 2,
+    "saved_visual": "error_examples/err_02_Antraknosa (168).jpg"
+  },
+  {
+    "rank": 3,
+    "image_index": 43,
+    "image": "Antraknosa (498).jpg",
+    "n_fp": 3,
+    "n_fn": 0,
+    "saved_visual": "error_examples/err_03_Antraknosa (498).jpg"
+  },
+  {
+    "rank": 4,
+    "image_index": 44,
+    "image": "Antraknosa (502).jpg",
+    "n_fp": 3,
+    "n_fn": 0,
+    "saved_visual": "error_examples/err_04_Antraknosa (502).jpg"
+  },
+  {
+    "rank": 5,
+    "image_index": 7,
+    "image": "Antraknosa (152).jpg",
+    "n_fp": 1,
+    "n_fn": 1,
+    "saved_visual": "error_examples/err_05_Antraknosa (152).jpg"
+  },
+  {
+    "rank": 6,
+    "image_index": 17,
+    "image": "Antraknosa (279).jpg",
+    "n_fp": 2,
+    "n_fn": 0,
+    "saved_visual": "error_examples/err_06_Antraknosa (279).jpg"
+  }
+]

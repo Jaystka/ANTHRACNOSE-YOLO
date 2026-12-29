@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\caption{Evaluation results (mean $\pm$ standard deviation across runs)}
+\centering
+\begin{tabular}{llllrrrr}
+\hline
+\textbf{Model} & \textbf{Epoch} & \textbf{LR} & \textbf{Img} & \textbf{Precision} & \textbf{Recall} & \textbf{mAP50} & \textbf{mAP50:95} \\
+\hline
+YOLOv8n & 50 & 0.001 & 640 & 0.88 & 0.94 & 0.95 & 0.67 \\
+YOLOv8n & 50 & 0.005 & 640 & 0.90 & 0.94 & 0.95 & 0.64 \\
+YOLOv8n & 50 & 0.01 & 640 & 0.87$\pm$0.01 & 0.94$\pm$0.01 & 0.93$\pm$0.01 & 0.63$\pm$0.01 \\
+YOLOv8n & 50 & 0.01 & 640 & 0.81 & 0.97 & 0.94 & 0.68 \\
+YOLOv8n & 50 & 0.01 & 800 & 0.90 & 0.92 & 0.93 & 0.62 \\
+YOLOv8n & 75 & 0.001 & 640 & 0.89 & 0.93 & 0.92 & 0.65 \\
+YOLOv8n & 75 & 0.005 & 640 & 0.90 & 0.93 & 0.94 & 0.64 \\
+YOLOv8n & 75 & 0.01 & 640 & 0.89 & 0.93 & 0.94 & 0.64 \\
+Faster R-CNN & 50 & 0.001 & 640 & 0.80 & 0.98 & 0.97 & 0.68 \\
+Faster R-CNN & 50 & 0.001 & 800 & 0.80$\pm$0.02 & 0.97$\pm$0.00 & 0.97$\pm$0.00 & 0.69$\pm$0.00 \\
+Faster R-CNN & 50 & 0.001 & 800 & 0.79 & 0.97 & 0.97 & 0.69 \\
+Faster R-CNN & 50 & 0.005 & 800 & 0.81 & 0.97 & 0.97 & 0.69 \\
+Faster R-CNN & 50 & 0.01 & 800 & 0.79 & 0.98 & 0.97 & 0.69 \\
+Faster R-CNN & 75 & 0.001 & 800 & 0.80 & 0.97 & 0.97 & 0.68 \\
+Faster R-CNN & 75 & 0.005 & 800 & 0.82 & 0.97 & 0.97 & 0.70 \\
+Faster R-CNN & 75 & 0.01 & 800 & 0.77 & 0.97 & 0.97 & 0.64 \\
+\hline
+\end{tabular}
+\label{tab:eval_rerun}
+\end{table}

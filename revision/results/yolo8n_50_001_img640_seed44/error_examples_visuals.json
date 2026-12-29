@@ -1,0 +1,50 @@
+[
+  {
+    "rank": 1,
+    "image_index": 3,
+    "image": "Antraknosa (126).jpg",
+    "n_fp": 2,
+    "n_fn": 4,
+    "saved_visual": "error_examples/err_01_Antraknosa (126).jpg"
+  },
+  {
+    "rank": 2,
+    "image_index": 11,
+    "image": "Antraknosa (168).jpg",
+    "n_fp": 1,
+    "n_fn": 2,
+    "saved_visual": "error_examples/err_02_Antraknosa (168).jpg"
+  },
+  {
+    "rank": 3,
+    "image_index": 80,
+    "image": "Pisang Sehat (302).jpg",
+    "n_fp": 2,
+    "n_fn": 1,
+    "saved_visual": "error_examples/err_03_Pisang Sehat (302).jpg"
+  },
+  {
+    "rank": 4,
+    "image_index": 87,
+    "image": "Pisang Sehat (39).jpg",
+    "n_fp": 3,
+    "n_fn": 0,
+    "saved_visual": "error_examples/err_04_Pisang Sehat (39).jpg"
+  },
+  {
+    "rank": 5,
+    "image_index": 2,
+    "image": "Antraknosa (12).jpg",
+    "n_fp": 1,
+    "n_fn": 1,
+    "saved_visual": "error_examples/err_05_Antraknosa (12).jpg"
+  },
+  {
+    "rank": 6,
+    "image_index": 23,
+    "image": "Antraknosa (319).jpg",
+    "n_fp": 2,
+    "n_fn": 0,
+    "saved_visual": "error_examples/err_06_Antraknosa (319).jpg"
+  }
+]

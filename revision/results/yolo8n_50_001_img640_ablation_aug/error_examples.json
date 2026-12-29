@@ -1,0 +1,943 @@
+{
+  "conf_op": 0.25,
+  "iou_op": 0.5,
+  "fp_reason_counts": {
+    "duplicate": 3,
+    "localization": 41,
+    "background": 16
+  },
+  "num_fp": 60,
+  "num_fn": 8,
+  "fp": [
+    {
+      "image_index": 3,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.7470972537994385,
+      "box": [
+        1.8615235090255737,
+        250.20835876464844,
+        507.1353454589844,
+        431.7442932128906
+      ],
+      "best_iou_same_class_gt": 0.20932064950466156,
+      "reason": "localization"
+    },
+    {
+      "image_index": 3,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.5598005652427673,
+      "box": [
+        169.2436981201172,
+        12.98766803741455,
+        510.3591003417969,
+        111.53679656982422
+      ],
+      "best_iou_same_class_gt": 0.38780921697616577,
+      "reason": "localization"
+    },
+    {
+      "image_index": 3,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.368893027305603,
+      "box": [
+        10.192773818969727,
+        111.625244140625,
+        487.1520690917969,
+        186.7617645263672
+      ],
+      "best_iou_same_class_gt": 0.2088623195886612,
+      "reason": "localization"
+    },
+    {
+      "image_index": 3,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.25694969296455383,
+      "box": [
+        8.778027534484863,
+        21.41657829284668,
+        510.4178161621094,
+        197.3948211669922
+      ],
+      "best_iou_same_class_gt": 0.3432896137237549,
+      "reason": "localization"
+    },
+    {
+      "image_index": 11,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.7286523580551147,
+      "box": [
+        0.508251965045929,
+        154.5957489013672,
+        509.94952392578125,
+        487.9142150878906
+      ],
+      "best_iou_same_class_gt": 0.48409467935562134,
+      "reason": "localization"
+    },
+    {
+      "image_index": 16,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.5460264682769775,
+      "box": [
+        206.57676696777344,
+        404.5365905761719,
+        462.9837341308594,
+        511.6788024902344
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 17,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.8357204794883728,
+      "box": [
+        10.366015434265137,
+        388.10009765625,
+        509.6758728027344,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 18,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.6365392208099365,
+      "box": [
+        1.3645508289337158,
+        0.41270753741264343,
+        507.34820556640625,
+        107.1668930053711
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 23,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.5416937470436096,
+      "box": [
+        1.078027367591858,
+        0.11514892429113388,
+        477.8457946777344,
+        103.0685043334961
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 23,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.4743162989616394,
+      "box": [
+        20.55341911315918,
+        395.52801513671875,
+        426.95068359375,
+        511.94091796875
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 26,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.5827001929283142,
+      "box": [
+        1.1691406965255737,
+        0.5054565668106079,
+        422.021484375,
+        97.81649017333984
+      ],
+      "best_iou_same_class_gt": 0.01794624887406826,
+      "reason": "localization"
+    },
+    {
+      "image_index": 28,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.33058568835258484,
+      "box": [
+        0.0,
+        1.0175659656524658,
+        506.0630798339844,
+        137.73805236816406
+      ],
+      "best_iou_same_class_gt": 0.018245568498969078,
+      "reason": "localization"
+    },
+    {
+      "image_index": 30,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.29524558782577515,
+      "box": [
+        0.0,
+        414.7801818847656,
+        512.0,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 32,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.8559278249740601,
+      "box": [
+        4.91455078125,
+        15.018847465515137,
+        511.3864440917969,
+        194.59951782226562
+      ],
+      "best_iou_same_class_gt": 0.4183628559112549,
+      "reason": "localization"
+    },
+    {
+      "image_index": 32,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.7357394099235535,
+      "box": [
+        0.0849609375,
+        312.6449279785156,
+        510.57305908203125,
+        509.88232421875
+      ],
+      "best_iou_same_class_gt": 0.011785341426730156,
+      "reason": "localization"
+    },
+    {
+      "image_index": 32,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.6529757976531982,
+      "box": [
+        1.122900366783142,
+        197.06944274902344,
+        508.427978515625,
+        307.70196533203125
+      ],
+      "best_iou_same_class_gt": 0.42661476135253906,
+      "reason": "localization"
+    },
+    {
+      "image_index": 34,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.33665767312049866,
+      "box": [
+        47.80898666381836,
+        0.10153808444738388,
+        511.2469787597656,
+        54.719970703125
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 36,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.776739776134491,
+      "box": [
+        0.8175293207168579,
+        348.1676940917969,
+        511.5626525878906,
+        511.44805908203125
+      ],
+      "best_iou_same_class_gt": 0.06377626955509186,
+      "reason": "localization"
+    },
+    {
+      "image_index": 36,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.4372877776622772,
+      "box": [
+        34.82241439819336,
+        0.0,
+        512.0,
+        93.5269775390625
+      ],
+      "best_iou_same_class_gt": 0.0038517049979418516,
+      "reason": "localization"
+    },
+    {
+      "image_index": 37,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.8641977906227112,
+      "box": [
+        8.14096736907959,
+        356.6687927246094,
+        511.728759765625,
+        511.9306335449219
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 37,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.255418598651886,
+      "box": [
+        353.85089111328125,
+        0.12150879204273224,
+        512.0,
+        91.56251525878906
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 38,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.6324185132980347,
+      "box": [
+        0.0,
+        0.10068359225988388,
+        104.24201965332031,
+        505.4877014160156
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 43,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.512161374092102,
+      "box": [
+        319.236328125,
+        15.763379096984863,
+        511.939453125,
+        511.77008056640625
+      ],
+      "best_iou_same_class_gt": 0.03046129085123539,
+      "reason": "localization"
+    },
+    {
+      "image_index": 44,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.7556837201118469,
+      "box": [
+        0.0,
+        0.969433605670929,
+        179.36216735839844,
+        497.4191589355469
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 44,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.6789082884788513,
+      "box": [
+        411.548828125,
+        1.0346192121505737,
+        512.0,
+        510.4339904785156
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 47,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.7731114029884338,
+      "box": [
+        0.0,
+        331.00616455078125,
+        509.4701232910156,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.48058584332466125,
+      "reason": "localization"
+    },
+    {
+      "image_index": 47,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.25593042373657227,
+      "box": [
+        0.973193347454071,
+        0.05619506910443306,
+        378.0487365722656,
+        75.09412384033203
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 48,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.43543553352355957,
+      "box": [
+        26.60546875,
+        0.15898437798023224,
+        507.9860534667969,
+        71.24893951416016
+      ],
+      "best_iou_same_class_gt": 0.0,
+      "reason": "background"
+    },
+    {
+      "image_index": 50,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.2621140480041504,
+      "box": [
+        0.0,
+        1.318945288658142,
+        79.6100845336914,
+        144.38743591308594
+      ],
+      "best_iou_same_class_gt": 0.07735107094049454,
+      "reason": "localization"
+    },
+    {
+      "image_index": 58,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.37983039021492004,
+      "box": [
+        42.42412185668945,
+        325.090087890625,
+        512.0,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.8145696520805359,
+      "reason": "duplicate"
+    },
+    {
+      "image_index": 59,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.46860039234161377,
+      "box": [
+        327.1947021484375,
+        70.12275695800781,
+        503.912109375,
+        509.17877197265625
+      ],
+      "best_iou_same_class_gt": 0.5422264337539673,
+      "reason": "duplicate"
+    },
+    {
+      "image_index": 59,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.3019959032535553,
+      "box": [
+        422.61260986328125,
+        198.86660766601562,
+        512.0,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.16732938587665558,
+      "reason": "localization"
+    },
+    {
+      "image_index": 61,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.6377044320106506,
+      "box": [
+        333.5163879394531,
+        0.7708740234375,
+        512.0,
+        246.0889129638672
+      ],
+      "best_iou_same_class_gt": 0.45089924335479736,
+      "reason": "localization"
+    },
+    {
+      "image_index": 61,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.5699647665023804,
+      "box": [
+        0.0,
+        22.949462890625,
+        88.37638854980469,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.3215085566043854,
+      "reason": "localization"
+    },
+    {
+      "image_index": 61,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.3535038232803345,
+      "box": [
+        0.03932495042681694,
+        18.6591796875,
+        43.30699920654297,
+        511.6914978027344
+      ],
+      "best_iou_same_class_gt": 0.07410604506731033,
+      "reason": "localization"
+    },
+    {
+      "image_index": 62,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.35537293553352356,
+      "box": [
+        0.7379394769668579,
+        420.1860046386719,
+        491.4057312011719,
+        512.0
+      ],
+      "best_iou_same_class_gt": null,
+      "reason": "background"
+    },
+    {
+      "image_index": 68,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.30836111307144165,
+      "box": [
+        0.4441284239292145,
+        360.0552062988281,
+        114.52251434326172,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.2399054914712906,
+      "reason": "localization"
+    },
+    {
+      "image_index": 70,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.6490761041641235,
+      "box": [
+        316.7606506347656,
+        1.28271484375,
+        437.2967224121094,
+        511.2658386230469
+      ],
+      "best_iou_same_class_gt": 0.5846378207206726,
+      "reason": "duplicate"
+    },
+    {
+      "image_index": 70,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.28399568796157837,
+      "box": [
+        0.34883424639701843,
+        0.0,
+        59.65864181518555,
+        501.88330078125
+      ],
+      "best_iou_same_class_gt": 0.213463693857193,
+      "reason": "localization"
+    },
+    {
+      "image_index": 72,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.7197500467300415,
+      "box": [
+        377.67498779296875,
+        0.0,
+        512.0,
+        511.9249572753906
+      ],
+      "best_iou_same_class_gt": 0.07400859892368317,
+      "reason": "localization"
+    },
+    {
+      "image_index": 72,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.6629859209060669,
+      "box": [
+        0.08758544921875,
+        1.5792969465255737,
+        103.11869049072266,
+        511.8980407714844
+      ],
+      "best_iou_same_class_gt": 0.0661148875951767,
+      "reason": "localization"
+    },
+    {
+      "image_index": 75,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.40722164511680603,
+      "box": [
+        441.3290100097656,
+        2.779370069503784,
+        511.38800048828125,
+        333.1719665527344
+      ],
+      "best_iou_same_class_gt": 0.26712799072265625,
+      "reason": "localization"
+    },
+    {
+      "image_index": 76,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.534288763999939,
+      "box": [
+        380.5690002441406,
+        5.017968654632568,
+        512.0,
+        245.68174743652344
+      ],
+      "best_iou_same_class_gt": 0.3150174915790558,
+      "reason": "localization"
+    },
+    {
+      "image_index": 79,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.3417765200138092,
+      "box": [
+        0.0,
+        35.441017150878906,
+        87.1316146850586,
+        304.485595703125
+      ],
+      "best_iou_same_class_gt": 0.21014150977134705,
+      "reason": "localization"
+    },
+    {
+      "image_index": 80,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.41464731097221375,
+      "box": [
+        0.15811768174171448,
+        23.758398056030273,
+        68.02734375,
+        511.5021667480469
+      ],
+      "best_iou_same_class_gt": 0.18513049185276031,
+      "reason": "localization"
+    },
+    {
+      "image_index": 81,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.3481040298938751,
+      "box": [
+        354.7885437011719,
+        0.13686524331569672,
+        511.9811706542969,
+        288.4220275878906
+      ],
+      "best_iou_same_class_gt": 0.3234909772872925,
+      "reason": "localization"
+    },
+    {
+      "image_index": 81,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.3351501226425171,
+      "box": [
+        63.9409065246582,
+        0.0,
+        152.86082458496094,
+        511.8910217285156
+      ],
+      "best_iou_same_class_gt": 0.34685564041137695,
+      "reason": "localization"
+    },
+    {
+      "image_index": 82,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.5775330662727356,
+      "box": [
+        374.1319274902344,
+        0.3270019590854645,
+        512.0,
+        275.1303405761719
+      ],
+      "best_iou_same_class_gt": 0.3417209982872009,
+      "reason": "localization"
+    },
+    {
+      "image_index": 83,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "score": 0.2944618761539459,
+      "box": [
+        358.22357177734375,
+        2.9549806118011475,
+        512.0,
+        511.958984375
+      ],
+      "best_iou_same_class_gt": null,
+      "reason": "background"
+    },
+    {
+      "image_index": 86,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.3514949381351471,
+      "box": [
+        384.1534729003906,
+        0.22677002847194672,
+        512.0,
+        171.57931518554688
+      ],
+      "best_iou_same_class_gt": 0.23327156901359558,
+      "reason": "localization"
+    },
+    {
+      "image_index": 87,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.6686645150184631,
+      "box": [
+        0.0,
+        330.7311706542969,
+        243.9833221435547,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.2548196017742157,
+      "reason": "localization"
+    },
+    {
+      "image_index": 88,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.6401064395904541,
+      "box": [
+        372.3501892089844,
+        0.0,
+        512.0,
+        507.0207214355469
+      ],
+      "best_iou_same_class_gt": 0.2269391119480133,
+      "reason": "localization"
+    },
+    {
+      "image_index": 92,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.5964731574058533,
+      "box": [
+        0.0,
+        318.1266784667969,
+        123.14192199707031,
+        492.29010009765625
+      ],
+      "best_iou_same_class_gt": 0.27016985416412354,
+      "reason": "localization"
+    },
+    {
+      "image_index": 93,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.31928953528404236,
+      "box": [
+        416.01983642578125,
+        3.522216796875,
+        511.9792175292969,
+        295.97021484375
+      ],
+      "best_iou_same_class_gt": 0.20405374467372894,
+      "reason": "localization"
+    },
+    {
+      "image_index": 94,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.5042740702629089,
+      "box": [
+        362.961669921875,
+        254.6604461669922,
+        512.0,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.26704347133636475,
+      "reason": "localization"
+    },
+    {
+      "image_index": 96,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.39184287190437317,
+      "box": [
+        0.02593994140625,
+        0.6703125238418579,
+        143.5279998779297,
+        218.88218688964844
+      ],
+      "best_iou_same_class_gt": 0.2823171317577362,
+      "reason": "localization"
+    },
+    {
+      "image_index": 97,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.2504282295703888,
+      "box": [
+        271.83746337890625,
+        0.531542956829071,
+        512.0,
+        90.34503173828125
+      ],
+      "best_iou_same_class_gt": 0.20952828228473663,
+      "reason": "localization"
+    },
+    {
+      "image_index": 98,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.5029588937759399,
+      "box": [
+        360.9533386230469,
+        356.6138610839844,
+        511.65673828125,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.37968072295188904,
+      "reason": "localization"
+    },
+    {
+      "image_index": 98,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.4292624294757843,
+      "box": [
+        15.787012100219727,
+        0.1032257080078125,
+        498.9361877441406,
+        48.309513092041016
+      ],
+      "best_iou_same_class_gt": 0.26644209027290344,
+      "reason": "localization"
+    },
+    {
+      "image_index": 99,
+      "class_id": 2,
+      "class_name": "sehat",
+      "score": 0.41904011368751526,
+      "box": [
+        439.2434997558594,
+        26.563329696655273,
+        512.0,
+        512.0
+      ],
+      "best_iou_same_class_gt": 0.09348747879266739,
+      "reason": "localization"
+    }
+  ],
+  "fn": [
+    {
+      "image_index": 3,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "box": [
+        15.0000638961792,
+        253.0001983642578,
+        315.00030517578125,
+        317.00018310546875
+      ]
+    },
+    {
+      "image_index": 3,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "box": [
+        315.00030517578125,
+        3.0003199577331543,
+        511.00006103515625,
+        183.00006103515625
+      ]
+    },
+    {
+      "image_index": 3,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "box": [
+        152.99993896484375,
+        405.00018310546875,
+        471.00006103515625,
+        480.0
+      ]
+    },
+    {
+      "image_index": 11,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "box": [
+        0.0,
+        248.0,
+        437.9998779296875,
+        436.000244140625
+      ]
+    },
+    {
+      "image_index": 32,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "box": [
+        22.999807357788086,
+        64.99967956542969,
+        510.99981689453125,
+        317.9998779296875
+      ]
+    },
+    {
+      "image_index": 41,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "box": [
+        131.00006103515625,
+        383.00006103515625,
+        505.00018310546875,
+        511.00006103515625
+      ]
+    },
+    {
+      "image_index": 47,
+      "class_id": 1,
+      "class_name": "antraknosa",
+      "box": [
+        204.99993896484375,
+        268.0,
+        500.99993896484375,
+        510.99981689453125
+      ]
+    },
+    {
+      "image_index": 96,
+      "class_id": 2,
+      "class_name": "sehat",
+      "box": [
+        0.00025599999935366213,
+        24.0,
+        138.0001220703125,
+        88.0
+      ]
+    }
+  ]
+}
